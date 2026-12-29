@@ -1,5 +1,16 @@
 # auth
 
+## 1.7.33
+
+### Patch Changes
+
+- [#13525](https://github.com/better-auth/better-auth/pull/13525) [`b7fe063`](https://github.com/better-auth/better-auth/commit/b7fe063475974a776eeb65035486a800ca2b530a) Thanks [@mydd7](https://github.com/mydd7)! - `auth generate` now escapes quotes and backslashes in Prisma string default values, so a field default such as `say "hi"` no longer produces an invalid schema.
+
+- Updated dependencies []:
+  - better-auth@1.7.33
+  - @better-auth/core@1.7.33
+  - @better-auth/telemetry@1.7.33
+
 ## 1.7.32
 
 ### Patch Changes
